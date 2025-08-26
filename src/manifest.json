@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "joplin-google-keep",
+	"app_min_version": "3.3",
+	"version": "1.0.0",
+	"name": "Google Keep Importer",
+	"description": "Import your notes from Google Keep to Joplin. Select a folder containing Google Keep JSON files from Google Takeout.",
+	"author": "salix",
+	"homepage_url": "",
+	"repository_url": "",
+	"keywords": ["import", "google-keep", "migration"],
+	"categories": ["integrations"],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
